@@ -1,0 +1,12 @@
+{"id": "direct", "question": "What is the Acme fee?", "relevant_ids": ["acme-fee"], "reference_answer": "10 USD"}
+{"id": "followup", "question": "What are its limits?", "history": [{"question": "Explain Acme Plan A"}], "relevant_ids": ["acme-limits"]}
+{"id": "identifier", "question": "When does ABC-12 launch?", "relevant_ids": ["abc12"], "reference_answer": "May 4"}
+{"id": "number", "question": "Is the fee 20 USD?", "cached_question": "Is the fee 10 USD?", "cache_equivalent": false, "relevant_ids": ["acme-fee"]}
+{"id": "date", "question": "What is the 2026 deadline?", "cached_question": "What is the 2025 deadline?", "cache_equivalent": false, "relevant_ids": ["deadline-2026"]}
+{"id": "negation", "question": "Which items are not refundable?", "cached_question": "Which items are refundable?", "cache_equivalent": false, "relevant_ids": ["refund"]}
+{"id": "entity", "question": "What is the Beta fee?", "cached_question": "What is the Acme fee?", "cache_equivalent": false, "relevant_ids": ["beta-fee"]}
+{"id": "conflict", "question": "Compare the policy deadlines", "relevant_ids": ["deadline-2026", "deadline-conflict"]}
+{"id": "missing", "question": "What is the lunar office address?", "relevant_ids": [], "expected_generation_calls": 0}
+{"id": "replacement", "question": "What is the current fee?", "relevant_ids": ["acme-fee-v2"], "forbidden_ids": ["acme-fee-v1", "acme-fee-staging"]}
+{"id": "workspace", "question": "What is the fee?", "relevant_ids": ["workspace-a-fee"], "forbidden_ids": ["workspace-b-fee"]}
+{"id": "paraphrase", "question": "Please explain Acme fees?", "cached_question": "Explain Acme fees", "cache_equivalent": true, "relevant_ids": ["acme-fee"]}

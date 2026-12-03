@@ -1,0 +1,7 @@
+.env
+.venv
+.uv-bootstrap
+storage
+__pycache__
+*.pyc
+*.egg-info

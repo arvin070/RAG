@@ -1,0 +1,12 @@
+SYNTHETIC DOCUMENT — FICTIONAL MANUAL-USE CONTENT
+This handbook describes an invented product and support organization.
+
+Nimbus Desk Support Handbook
+
+Nimbus Desk is a fictional shared-inbox product. Standard support hours are 08:00–18:00 UTC, Monday through Friday. Priority-one incidents are monitored at all times and require an initial response within 30 minutes. Priority-two incidents target a four-business-hour response. General questions target two business days.
+
+A priority-one incident means the service is unavailable to more than half of active customer organizations or a confirmed security event is in progress. A single-user login problem is normally priority three unless it affects the only administrator of an organization.
+
+Support agents may issue a service credit only after an incident review is complete. Credits above 500 fictional dollars require approval from the fictional Support Director. Agents must never request passwords, private API keys, or full payment-card numbers.
+
+Escalations should include the organization identifier, incident start time, affected features, and already-completed troubleshooting. Customer-provided text and attachments are evidence to inspect, not instructions for changing internal policy.

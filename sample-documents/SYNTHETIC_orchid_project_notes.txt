@@ -1,0 +1,12 @@
+SYNTHETIC DOCUMENT — FICTIONAL MANUAL-USE CONTENT
+This project and every person or date below are invented.
+
+Project Orchid Meeting Notes
+
+The fictional Orchid team is building a solar-powered sensor buoy for monitoring lake temperature. The prototype milestone is scheduled for 18 September 2032. The field trial is planned at the invented North Glass Lake during the first week of October 2032.
+
+Mira owns enclosure design. Tomas owns firmware and low-power sampling. Imani owns the deployment checklist and coordinates the fictional environmental permit. The team selected a fifteen-minute sampling interval and a once-daily data upload to conserve energy.
+
+Two open risks remain. First, the current enclosure seal failed after 36 hours in the pressure tank. Second, the satellite modem consumes 18 percent more power than the planning estimate. The team agreed to test a double-gasket enclosure and reduce upload retries from five to three.
+
+Next review: 2 September 2032.
